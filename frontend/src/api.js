@@ -1,10 +1,10 @@
 // Calls the Spring Boot API. In dev, vite.config.js proxies /api to http://localhost:8080.
 // In production the React build is served by Spring Boot itself, so /api is the same origin.
 const photos = {
-  dwight: "/dwight-ramos.png",
-  bella: "/bela-padilla.jpg",
-  liza: "/member-rose.jpg",
-  donny: "/piolo.jpg",
+  dwight: "./dwight-ramos.png",
+  bella: "./bela-padilla.jpg",
+  liza: "./member-rose.jpg",
+  donny: "./piolo.jpg",
 };
 const photoAliases = {
   "dwight ramos": photos.dwight,

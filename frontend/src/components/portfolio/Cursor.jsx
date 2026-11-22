@@ -238,7 +238,7 @@ export default function Cursor({ folder, alt = "", backText = "", interactive = 
     const sound = soundChoices[Math.floor(Math.random() * soundChoices.length)];
     previousReleaseSound.current = sound;
     releaseAudio.current?.pause();
-    releaseAudio.current = new Audio(`/audio/venzon/${sound}`);
+    releaseAudio.current = new Audio(`./audio/venzon/${sound}`);
     releaseAudio.current.volume = 0.85;
     releaseAudio.current.play().catch(() => {});
     setPose("neutral");

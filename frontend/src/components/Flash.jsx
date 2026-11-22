@@ -1,10 +1,10 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const LIGHT_MODE_SOUNDS = [
-  "/audio/venzon/lebron-x-steve-lacy.mp3",
-  "/audio/venzon/lebron-james-soothing-music.mp3",
-  "/audio/venzon/lebron-james.mp3",
-  "/audio/venzon/lebron.mp3",
+  "./audio/venzon/lebron-x-steve-lacy.mp3",
+  "./audio/venzon/lebron-james-soothing-music.mp3",
+  "./audio/venzon/lebron-james.mp3",
+  "./audio/venzon/lebron.mp3",
 ];
 
 export default function Flash({ onDone, type = "light" }) {
@@ -48,7 +48,7 @@ export default function Flash({ onDone, type = "light" }) {
 
   return (
     <div className={`flash${portfolioTransition ? " portfolio-flash" : ""}`} onClick={finish} onAnimationEnd={(event) => event.target === event.currentTarget && finish()}>
-      <img src={portfolioTransition ? "/portfolio-transition-cutout.png" : "/sunshine.png"} alt={portfolioTransition ? "Baby looking at the camera" : "Sunshine meme"} />
+      <img src={portfolioTransition ? "./portfolio-transition-cutout.png" : "./sunshine.png"} alt={portfolioTransition ? "Baby looking at the camera" : "Sunshine meme"} />
       <span>{portfolioTransition ? "Enjoy the music ;)" : "Light mode activated. Sorry for your eyes."}</span>
       {!portfolioTransition && <audio ref={audioRef} src={soundSrc} preload="auto" aria-hidden="true" style={{ display: "none" }} />}
     </div>

@@ -20,7 +20,7 @@ const DATA = {
   ],
 
   projects: [
-    { title: "Graphic Design Portfolio", text: "View portfolio", pdf: "/GARCIA-PHIONA-PORTFOLIO.pdf" },
+    { title: "Graphic Design Portfolio", text: "View portfolio", pdf: "./GARCIA-PHIONA-PORTFOLIO.pdf" },
     { title: "CTPR Club Group Portfolio", text: "Group portfolio website." },
     { title: "EaseAccess", text: "Barangay document request system.", img: "easeaccess" },
     { title: "ReadAble", text: "Web-based interactive reading comprehension support application for children with autism spectrum disorder (ASD).", img: "readable" },
@@ -76,7 +76,7 @@ const DATA = {
 
 const PAGES = ["About Me", "Projects", "Skills", "Hobbies", "Side Quests" ];
 
-const PHOTO_DIR = "/photos/phio";
+const PHOTO_DIR = "./photos/phio";
 const PHOTO_EXTS = ["jpg", "jpeg", "png", "webp"];
 
 

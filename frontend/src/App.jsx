@@ -392,7 +392,7 @@ function Landing({ go, dark, toggle, members }) {
           <p>Baby &amp; Bebu, coding since 2024</p>
         </div>
         <div className="landing-story-image">
-          <img src="/baby-bebu.jpg" alt="Baby and Bebu smiling together" loading="lazy" />
+          <img src="./baby-bebu.jpg" alt="Baby and Bebu smiling together" loading="lazy" />
         </div>
       </section>
     </main>
@@ -603,7 +603,7 @@ function App() {
   }, []);
   const startCardTwoMusic = useCallback(() => {
     stopCardTwoMusic();
-    const audio = new Audio("/Gusto%20Ko%20Sakin%20Ka%20Lang%20-%20Robledo%20Timido%20(Lyrics).mp3");
+    const audio = new Audio("./Gusto%20Ko%20Sakin%20Ka%20Lang%20-%20Robledo%20Timido%20(Lyrics).mp3");
     audio.loop = true;
     profileMusicRef.current = audio;
     return audio.play().catch((error) => {

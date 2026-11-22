@@ -2,9 +2,9 @@ import { useEffect, useRef, useState } from "react";
 import "@google/model-viewer";
 
 const ACCENT = "#3fb0a6";
-const HERO_STILL = "/photos/timbas/carlo-reference.png";
+const HERO_STILL = "./photos/timbas/carlo-reference.png";
 const HERO_FRAME_COUNT = 480;
-const ASSET = "/photos/timbas/";
+const ASSET = "./photos/timbas/";
 const STORIES = [
   { title: "Make the repeatable automatic.", text: "Good automation gives people more room to focus on the work that needs them.", image: "workflow-node.webp", side: "left" },
   { title: "Let useful agents do the busywork.", text: "AI can move routine tasks forward while people stay in control of the decisions.", image: "automation-orb.png", side: "left" },
@@ -193,7 +193,7 @@ export default function TimbasPortfolio({ member, next, go }) {
     document.getElementById(id)?.scrollIntoView({ behavior: reducedMotion.current ? "auto" : "smooth" });
   };
   const introOpacity = Math.max(0, 1 - progress * 5.8);
-  const coreModel = "/models/timbas-automation-core.glb";
+  const coreModel = "./models/timbas-automation-core.glb";
 
   return (
     <div className="timbas-page" ref={pageRef}>
@@ -214,7 +214,7 @@ export default function TimbasPortfolio({ member, next, go }) {
       <main>
         <section id="home" className="tb-home-track" ref={homeRef} aria-label="Home">
           <div className="tb-home-sticky">
-            <img ref={stillRef} className="tb-hero-media tb-hero-still" src="/photos/timbas/carlo-hero-poster.webp" alt="Carlo Timbas" />
+            <img ref={stillRef} className="tb-hero-media tb-hero-still" src="./photos/timbas/carlo-hero-poster.webp" alt="Carlo Timbas" />
             <canvas ref={canvasRef} className="tb-hero-media tb-hero-canvas" aria-hidden="true" />
             <div className="tb-hero-tint" /><div className="tb-hero-grain" />
             <div className="tb-hero-intro" style={{ opacity: introOpacity, filter: `blur(${progress * 8}px)`, "--tb-intro-y": `${progress * -12}px` }}>
@@ -287,7 +287,7 @@ export default function TimbasPortfolio({ member, next, go }) {
 
       <div className="tb-core-float" aria-hidden="true" style={{ left: coreView.side === "left" ? "4vw" : "calc(96vw - min(32vw, 390px))", opacity: coreView.visible ? 0.42 : 0 }}>
         <div className="tb-core" style={{ transform: `rotateY(${coreView.rotate}deg) rotateX(4deg)` }}>
-          <model-viewer src={coreModel} poster="/photos/timbas/core-detail.png" alt="A sculptural 3D automation core with glass plates, machined gears, and jade-lit pathways" camera-orbit={motionReduced ? "0deg 75deg 125%" : "calc(0deg + env(window-scroll-y) * 360deg) 75deg 125%"} camera-target="0m 0m 0m" camera-controls disable-zoom interaction-prompt="none" touch-action="pan-y" loading="eager" shadow-intensity="0.55" exposure="1.08" style={{ width: "100%", height: "100%", background: "transparent", "--poster-color": "transparent" }} />
+          <model-viewer src={coreModel} poster="./photos/timbas/core-detail.png" alt="A sculptural 3D automation core with glass plates, machined gears, and jade-lit pathways" camera-orbit={motionReduced ? "0deg 75deg 125%" : "calc(0deg + env(window-scroll-y) * 360deg) 75deg 125%"} camera-target="0m 0m 0m" camera-controls disable-zoom interaction-prompt="none" touch-action="pan-y" loading="eager" shadow-intensity="0.55" exposure="1.08" style={{ width: "100%", height: "100%", background: "transparent", "--poster-color": "transparent" }} />
         </div>
       </div>
       <footer className="tb-footer"><span>© {new Date().getFullYear()} CARLO TIMBAS</span><button onClick={() => go?.("deck")}>CTPR Club ↑</button>{next && <button onClick={() => go?.(next.id)}>Next: {next.name} →</button>}</footer>
